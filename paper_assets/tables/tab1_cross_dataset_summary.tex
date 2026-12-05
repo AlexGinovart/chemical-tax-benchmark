@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\caption{Cross-database performance summary across NCI (5k), ChEMBL (100k), ZINC (250k), and PubChem 3D (1M) excluding logical SMARTS query B3.}
+\label{tab:cross_dataset_summary}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+Dataset & Engine & Pure FP & Pure FN & Hyb. FN & Med. Hybrid (ms) & Speedup & $\tau_{\mathrm{chem}}$ (\%) \\
+\midrule
+NCI (5k) & RDKit (VF2) & 0 & 0 & 0 & 48.06 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 1,745 & 193 & 0 & 12.03 & 2.68$\times$ & 74.3 \\
+ & VF3 & 1,741 & 209 & 14 & 46.04 & 0.92$\times$ & 18.2 \\
+ & SIGMo & 1,443 & 490 & 14 & 80.53 & 0.58$\times$ & 26.2 \\
+ & Glasgow & 1,745 & 193 & 0 & 1451.08 & 0.03$\times$ & 1.1 \\
+\midrule
+ChEMBL (100k) & RDKit (VF2) & 0 & 0 & 0 & 1672.88 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 28,934 & 6,209 & 0 & 844.21 & 2.08$\times$ & 72.2 \\
+ & VF3 & 28,850 & 6,430 & 192 & 1675.12 & 0.94$\times$ & 22.0 \\
+ & SIGMo & 32,912 & 15,968 & 192 & 4241.98 & 0.25$\times$ & 24.0 \\
+ & Glasgow & 28,934 & 6,209 & 0 & 39691.59 & 0.04$\times$ & 1.4 \\
+\midrule
+ZINC (250k) & RDKit (VF2) & 0 & 0 & 0 & 2443.92 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 33,558 & 1,578 & 0 & 398.30 & 5.15$\times$ & 71.5 \\
+ & VF3 & 33,146 & 3,449 & 1,665 & 2085.73 & 1.11$\times$ & 17.9 \\
+ & SIGMo & 51,444 & 13,850 & 1,665 & 2856.73 & 0.86$\times$ & 26.0 \\
+ & Glasgow & 33,558 & 1,578 & 0 & 77457.98 & 0.03$\times$ & 0.9 \\
+\midrule
+PubChem 3D (1M) & RDKit (VF2) & 0 & 0 & 0 & 14616.51 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 387,072 & 31,899 & 0 & 4332.64 & 3.67$\times$ & 72.8 \\
+ & VF3 & 387,023 & 32,164 & 168 & 12134.29 & 1.12$\times$ & 23.9 \\
+ & SIGMo & 379,009 & 182,534 & 168 & 22859.90 & 0.62$\times$ & 30.9 \\
+ & Glasgow & 387,072 & 31,899 & 0 & 296569.95 & 0.05$\times$ & 1.8 \\
+\bottomrule
+\end{tabular}
+\end{table}

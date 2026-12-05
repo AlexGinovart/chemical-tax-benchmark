@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Query-level breakdown on PubChem 3D (1,000,000 molecules) comparing RDKit native against Whitehouse and VF3 hybrid pipelines.}
+\label{tab:pubchem1m_breakdown}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Set & Query & GT Hits & RDKit 3D (s) & WH Hyb. (s) & WH Speedup & WH $\tau_{\mathrm{chem}}$ (\%) & VF3 Hyb. (s) & VF3 $\tau_{\mathrm{chem}}$ (\%) \\
+\midrule
+Set A & \texttt{A1} & 43,045 & 15.88 & 4.33 & 3.67$\times$ & 78.6 & 12.13 & 28.0 \\
+Set A & \texttt{A2} & 22,718 & 9.51 & 6.66 & 1.43$\times$ & 95.1 & 15.83 & 40.7 \\
+Set B & \texttt{B1} & 31,899 & 19.03 & 1.66 & 11.45$\times$ & 58.9 & 8.70 & 11.1 \\
+Set B & \texttt{B2} & 31,899 & 19.08 & 1.66 & 11.46$\times$ & 58.4 & 8.61 & 11.3 \\
+Set B (SMARTS) & \texttt{B3} & 961,116 & 11.28 & 0.01 & 1267.67$\times$ & 0.0 & 2.98 & 0.0 \\
+Set C & \texttt{C1} & 36,269 & 14.62 & 9.41 & 1.55$\times$ & 97.5 & 17.71 & 52.8 \\
+Set C & \texttt{C2} & 14,197 & 6.94 & 0.47 & 14.73$\times$ & 69.6 & 6.18 & 5.4 \\
+Set C & \texttt{C3} & 80,103 & 14.47 & 14.67 & 0.99$\times$ & 98.3 & 44.56 & 32.5 \\
+Set C & \texttt{C4} & 61,053 & 14.69 & 14.82 & 0.99$\times$ & 98.1 & 44.51 & 32.9 \\
+Set D & \texttt{D1} & 947 & 13.03 & 1.45 & 8.96$\times$ & 0.4 & 10.67 & 0.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

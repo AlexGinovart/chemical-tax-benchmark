@@ -1,0 +1,9 @@
+
+# Benchmark datasets, compiled binaries & intermediate batches
+data/
+.venv/
+*.so
+*.o
+results/pubchem1m_100k_batches/
+results/pubchem1m_chunks/
+__pycache__/

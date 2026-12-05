@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Set A: 2D Topology --- VF3 full metrics across all four databases.}
+\label{tab:SetA_VF3}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{A1} & 295 & 295 & 0 & 0 & 763 & 295 & 0 & 0 & 30.69 & 35.30 & 6.95 & 42.25 \\
+ & \texttt{A2} & 57 & 56 & 0 & 1 & 1,282 & 56 & 0 & 1 & 30.30 & 36.29 & 9.75 & 46.04 \\
+\midrule
+ChEMBL (100k) & \texttt{A1} & 9,687 & 9,593 & 0 & 94 & 29,740 & 9,599 & 0 & 88 & 980.02 & 1206.03 & 491.38 & 1697.40 \\
+ & \texttt{A2} & 1,866 & 1,790 & 0 & 76 & 43,472 & 1,800 & 0 & 66 & 885.48 & 1142.39 & 469.89 & 1612.28 \\
+\midrule
+ZINC (250k) & \texttt{A1} & 27,162 & 26,314 & 0 & 848 & 59,715 & 26,374 & 0 & 788 & 1828.52 & 2170.05 & 638.83 & 2808.88 \\
+ & \texttt{A2} & 5,227 & 4,888 & 0 & 339 & 38,704 & 4,892 & 0 & 335 & 1620.34 & 1769.58 & 316.15 & 2085.73 \\
+\midrule
+PubChem (1M) & \texttt{A1} & 43,045 & 42,994 & 0 & 51 & 204,278 & 42,994 & 0 & 51 & 7259.02 & 8740.28 & 3394.01 & 12134.29 \\
+ & \texttt{A2} & 22,718 & 22,708 & 0 & 10 & 607,575 & 22,708 & 0 & 10 & 7075.14 & 9379.87 & 6450.11 & 15829.99 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

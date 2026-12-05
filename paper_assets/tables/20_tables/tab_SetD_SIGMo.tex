@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Set D: Combinatorial Symmetry --- SIGMo full metrics across all four databases.}
+\label{tab:SetD_SIGMo}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{D1} & 8 & 8 & 0 & 0 & 8 & 8 & 0 & 0 & 84.88 & 450.04 & 0.05 & 450.08 \\
+\midrule
+ChEMBL (100k) & \texttt{D1} & 280 & 275 & 0 & 5 & 280 & 280 & 0 & 0 & 4797.34 & 28117.92 & 2.49 & 28120.41 \\
+\midrule
+ZINC (250k) & \texttt{D1} & 272 & 259 & 0 & 13 & 272 & 272 & 0 & 0 & 1930.36 & 7235.21 & 4.89 & 7240.09 \\
+\midrule
+PubChem (1M) & \texttt{D1} & 947 & 930 & 0 & 17 & 954 & 947 & 0 & 0 & 4742.59 & 98363.72 & 7.68 & 98371.40 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

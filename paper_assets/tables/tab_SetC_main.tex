@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\caption{Summary comparison across engines for Set C: 3D Chirality \& Cis/Trans (median hybrid time in ms, speedup vs.\ RDKit, and $\tau_{\mathrm{chem}}$).}
+\label{tab:SetC_main}
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+Database & Engine & Pure FP & Pure FN & Hyb. FN & Med. $T_{\mathrm{hyb}}$ (ms) & Speedup & $\tau_{\mathrm{chem}}$ (\%) \\
+\midrule
+NCI (5k) & RDKit (VF2) & 0 & 0 & 0 & 47.38 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 1,745 & 0 & 0 & 39.65 & 1.27$\times$ & 94.3 \\
+ & VF3 & 1,741 & 15 & 13 & 119.95 & 0.49$\times$ & 26.8 \\
+ & SIGMo & 1,420 & 266 & 13 & 57.06 & 0.84$\times$ & 52.4 \\
+ & Glasgow & 1,745 & 0 & 0 & 1577.16 & 0.03$\times$ & 2.0 \\
+\midrule
+ChEMBL (100k) & RDKit (VF2) & 0 & 0 & 0 & 1607.29 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 28,934 & 0 & 0 & 1164.46 & 1.49$\times$ & 94.3 \\
+ & VF3 & 28,850 & 51 & 38 & 3716.15 & 0.57$\times$ & 27.0 \\
+ & SIGMo & 32,397 & 8,783 & 38 & 2028.27 & 0.71$\times$ & 49.0 \\
+ & Glasgow & 28,934 & 0 & 0 & 39519.81 & 0.04$\times$ & 2.3 \\
+\midrule
+ZINC (250k) & RDKit (VF2) & 0 & 0 & 0 & 2433.85 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 33,558 & 0 & 0 & 1634.71 & 2.05$\times$ & 94.9 \\
+ & VF3 & 33,146 & 684 & 542 & 4254.12 & 0.75$\times$ & 29.5 \\
+ & SIGMo & 51,218 & 8,527 & 542 & 2814.05 & 0.92$\times$ & 50.1 \\
+ & Glasgow & 33,558 & 0 & 0 & 78281.84 & 0.03$\times$ & 1.7 \\
+\midrule
+PubChem (1M) & RDKit (VF2) & 0 & 0 & 0 & 14543.43 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 387,072 & 0 & 0 & 12040.07 & 1.27$\times$ & 90.9 \\
+ & VF3 & 387,023 & 204 & 107 & 31109.74 & 0.58$\times$ & 30.9 \\
+ & SIGMo & 373,154 & 145,393 & 107 & 15934.11 & 0.91$\times$ & 56.0 \\
+ & Glasgow & 387,072 & 0 & 0 & 312807.79 & 0.04$\times$ & 3.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

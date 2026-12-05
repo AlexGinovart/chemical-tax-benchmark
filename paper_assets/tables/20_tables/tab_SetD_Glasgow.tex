@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Set D: Combinatorial Symmetry --- Glasgow Subgraph Solver full metrics across all four databases.}
+\label{tab:SetD_Glasgow}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{D1} & 8 & 8 & 0 & 0 & 8 & 8 & 0 & 0 & 1175.53 & 1165.66 & 0.05 & 1165.71 \\
+\midrule
+ChEMBL (100k) & \texttt{D1} & 280 & 280 & 0 & 0 & 280 & 280 & 0 & 0 & 33889.54 & 33613.19 & 3.09 & 33616.28 \\
+\midrule
+ZINC (250k) & \texttt{D1} & 272 & 272 & 0 & 0 & 272 & 272 & 0 & 0 & 69472.84 & 71220.76 & 2.94 & 71223.70 \\
+\midrule
+PubChem (1M) & \texttt{D1} & 947 & 947 & 0 & 0 & 954 & 947 & 0 & 0 & 283742.53 & 282262.53 & 8.19 & 282270.72 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

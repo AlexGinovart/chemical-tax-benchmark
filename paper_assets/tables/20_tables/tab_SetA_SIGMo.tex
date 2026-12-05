@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Set A: 2D Topology --- SIGMo full metrics across all four databases.}
+\label{tab:SetA_SIGMo}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{A1} & 295 & 270 & 0 & 25 & 763 & 295 & 0 & 0 & 18.60 & 82.12 & 7.13 & 89.25 \\
+ & \texttt{A2} & 57 & 50 & 0 & 7 & 1,282 & 56 & 0 & 1 & 11.46 & 48.74 & 8.66 & 57.40 \\
+\midrule
+ChEMBL (100k) & \texttt{A1} & 9,687 & 8,933 & 0 & 754 & 29,740 & 9,599 & 0 & 88 & 1879.58 & 7128.55 & 489.04 & 7617.58 \\
+ & \texttt{A2} & 1,866 & 1,622 & 0 & 244 & 43,472 & 1,800 & 0 & 66 & 1088.73 & 3784.31 & 457.68 & 4241.98 \\
+\midrule
+ZINC (250k) & \texttt{A1} & 27,162 & 24,105 & 0 & 3,057 & 59,715 & 26,374 & 0 & 788 & 999.41 & 2728.97 & 641.59 & 3370.57 \\
+ & \texttt{A2} & 5,227 & 4,552 & 0 & 675 & 38,704 & 4,892 & 0 & 335 & 692.42 & 2323.92 & 327.69 & 2651.61 \\
+\midrule
+PubChem (1M) & \texttt{A1} & 43,045 & 41,198 & 0 & 1,847 & 204,278 & 42,994 & 0 & 51 & 2400.41 & 22286.90 & 3293.81 & 25580.72 \\
+ & \texttt{A2} & 22,718 & 19,314 & 0 & 3,404 & 607,575 & 22,708 & 0 & 10 & 1285.13 & 10346.49 & 6184.62 & 16531.11 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

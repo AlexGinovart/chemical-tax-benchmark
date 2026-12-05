@@ -1,0 +1,6 @@
+Engine,Pure_FP_tot,Pure_FN_tot,Hybrid_FP_tot,Hybrid_FN_tot,Median_Pure_ms,Median_Hybrid_ms,Median_Speedup,Avg_ChemTax_%
+RDKit (VF2 nativo),0,0,0,0,12942.12,14616.51,1.0,0.0
+VF3,387023,32164,0,168,7233.74,12134.29,1.12,23.9
+Glasgow,387072,31899,0,0,285795.19,296569.95,0.05,1.8
+SIGMo,379009,182534,0,168,2391.6,22859.9,0.62,30.9
+Whitehouse,387072,31899,0,0,354.82,4332.64,3.67,72.8

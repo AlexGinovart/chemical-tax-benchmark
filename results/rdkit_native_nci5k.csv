@@ -1,0 +1,11 @@
+Query,2D_median_ms,2D_p95_ms,2D_hits,3D_chiral_median_ms,3D_chiral_p95_ms,3D_chiral_hits,Chiral_diff_hits
+A1_piperidine,53.941,54.565,295,55.525,56.169,295,0
+A2_cyclohexyl_amine,32.258,32.876,57,32.213,33.104,57,0
+B1_indole_arom,53.697,54.489,193,55.505,56.006,193,0
+B2_indole_kekule,53.694,54.092,193,57.259,57.724,193,0
+B3_smarts_hetero_ring,41.103,42.227,3247,43.084,44.244,3247,0
+C1_chiral_secbutanol,44.552,45.523,1081,46.699,47.718,954,127
+C2_chiral_aminoacid,30.111,30.753,387,27.946,28.992,295,92
+C3_trans_alkene,44.785,45.446,764,48.292,48.736,2,762
+C4_cis_alkene,43.882,44.319,764,48.062,48.384,0,764
+D1_adamantane,44.469,44.743,8,45.818,47.107,8,0

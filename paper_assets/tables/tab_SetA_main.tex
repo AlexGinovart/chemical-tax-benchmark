@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\caption{Summary comparison across engines for Set A: 2D Topology (median hybrid time in ms, speedup vs.\ RDKit, and $\tau_{\mathrm{chem}}$).}
+\label{tab:SetA_main}
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{llrrrrrr}
+\toprule
+Database & Engine & Pure FP & Pure FN & Hyb. FN & Med. $T_{\mathrm{hyb}}$ (ms) & Speedup & $\tau_{\mathrm{chem}}$ (\%) \\
+\midrule
+NCI (5k) & RDKit (VF2) & 0 & 0 & 0 & 43.87 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 0 & 0 & 0 & 11.84 & 3.72$\times$ & 83.7 \\
+ & VF3 & 0 & 1 & 1 & 44.14 & 1.01$\times$ & 18.8 \\
+ & SIGMo & 0 & 32 & 1 & 73.33 & 0.59$\times$ & 11.5 \\
+ & Glasgow & 0 & 0 & 0 & 1455.74 & 0.03$\times$ & 0.7 \\
+\midrule
+ChEMBL (100k) & RDKit (VF2) & 0 & 0 & 0 & 1498.33 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 0 & 0 & 0 & 709.06 & 2.11$\times$ & 73.9 \\
+ & VF3 & 0 & 170 & 154 & 1654.84 & 0.90$\times$ & 29.0 \\
+ & SIGMo & 0 & 998 & 154 & 5929.78 & 0.25$\times$ & 8.6 \\
+ & Glasgow & 0 & 0 & 0 & 42470.64 & 0.03$\times$ & 1.1 \\
+\midrule
+ZINC (250k) & RDKit (VF2) & 0 & 0 & 0 & 2530.19 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 0 & 0 & 0 & 619.76 & 4.36$\times$ & 85.3 \\
+ & VF3 & 0 & 1,187 & 1,123 & 2447.30 & 1.03$\times$ & 19.0 \\
+ & SIGMo & 0 & 3,732 & 1,123 & 3011.09 & 0.83$\times$ & 15.7 \\
+ & Glasgow & 0 & 0 & 0 & 83362.02 & 0.03$\times$ & 0.6 \\
+\midrule
+PubChem (1M) & RDKit (VF2) & 0 & 0 & 0 & 12696.22 & 1.00$\times$ & 0.0 \\
+ & Whitehouse & 0 & 0 & 0 & 5498.64 & 2.55$\times$ & 86.9 \\
+ & VF3 & 0 & 61 & 61 & 13982.14 & 0.95$\times$ & 34.4 \\
+ & SIGMo & 0 & 5,251 & 61 & 21055.91 & 0.60$\times$ & 25.1 \\
+ & Glasgow & 0 & 0 & 0 & 299627.67 & 0.04$\times$ & 1.6 \\
+\bottomrule
+\end{tabular}
+\end{table}

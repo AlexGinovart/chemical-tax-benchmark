@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Set A: 2D Topology --- Whitehouse Engine full metrics across all four databases.}
+\label{tab:SetA_Whitehouse}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{A1} & 295 & 295 & 0 & 0 & 763 & 295 & 0 & 0 & 2.20 & 2.88 & 8.77 & 11.65 \\
+ & \texttt{A2} & 57 & 57 & 0 & 0 & 1,283 & 57 & 0 & 0 & 0.86 & 0.94 & 11.09 & 12.03 \\
+\midrule
+ChEMBL (100k) & \texttt{A1} & 9,687 & 9,687 & 0 & 0 & 29,831 & 9,687 & 0 & 0 & 383.44 & 397.89 & 502.42 & 900.31 \\
+ & \texttt{A2} & 1,866 & 1,866 & 0 & 0 & 43,544 & 1,866 & 0 & 0 & 37.32 & 41.28 & 476.53 & 517.80 \\
+\midrule
+ZINC (250k) & \texttt{A1} & 27,162 & 27,162 & 0 & 0 & 60,512 & 27,162 & 0 & 0 & 95.42 & 126.74 & 714.47 & 841.22 \\
+ & \texttt{A2} & 5,227 & 5,227 & 0 & 0 & 39,063 & 5,227 & 0 & 0 & 52.99 & 57.36 & 340.95 & 398.30 \\
+\midrule
+PubChem (1M) & \texttt{A1} & 43,045 & 43,045 & 0 & 0 & 204,354 & 43,045 & 0 & 0 & 772.10 & 925.80 & 3406.84 & 4332.64 \\
+ & \texttt{A2} & 22,718 & 22,718 & 0 & 0 & 607,621 & 22,718 & 0 & 0 & 283.06 & 324.77 & 6339.88 & 6664.65 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

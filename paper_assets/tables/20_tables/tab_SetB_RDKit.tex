@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\caption{Set B: Aromaticity, Kekul\'e \& SMARTS --- RDKit (VF2 Native) across all four databases.}
+\label{tab:SetB_RDKit}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Database & Q & 2D Hits & 3D Hits & Diff & 2D Med. (ms) & 2D $p_{95}$ (ms) & 3D Med. (ms) & 3D $p_{95}$ (ms) \\
+\midrule
+NCI (5k) & \texttt{B1} & 193 & 193 & 0 & 53.70 & 54.49 & 55.51 & 56.01 \\
+ & \texttt{B2} & 193 & 193 & 0 & 53.69 & 54.09 & 57.26 & 57.72 \\
+ & \texttt{B3} & 3,247 & 3,247 & 0 & 41.10 & 42.23 & 43.08 & 44.24 \\
+\midrule
+ChEMBL (100k) & \texttt{B1} & 6,209 & 6,209 & 0 & 2061.88 & 2071.34 & 2187.47 & 2699.78 \\
+ & \texttt{B2} & 6,209 & 6,209 & 0 & 2203.59 & 2441.82 & 2380.76 & 2581.14 \\
+ & \texttt{B3} & 88,924 & 88,924 & 0 & 1088.83 & 1101.86 & 1144.17 & 1153.11 \\
+\midrule
+ZINC (250k) & \texttt{B1} & 1,578 & 1,578 & 0 & 2702.37 & 2712.18 & 2750.82 & 2770.09 \\
+ & \texttt{B2} & 1,578 & 1,578 & 0 & 2688.91 & 2707.06 & 2743.73 & 2837.15 \\
+ & \texttt{B3} & 138,514 & 138,514 & 0 & 2460.05 & 2504.65 & 2516.73 & 2763.35 \\
+\midrule
+PubChem (1M) & \texttt{B1} & 31,899 & 31,899 & 0 & 18435.70 & 18727.13 & 19027.23 & 19689.29 \\
+ & \texttt{B2} & 31,899 & 31,899 & 0 & 18391.95 & 18795.90 & 19075.25 & 19755.14 \\
+ & \texttt{B3} & 961,116 & 961,116 & 0 & 10797.95 & 10990.49 & 11278.43 & 11441.89 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

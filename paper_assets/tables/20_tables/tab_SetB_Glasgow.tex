@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\caption{Set B: Aromaticity, Kekul\'e \& SMARTS --- Glasgow Subgraph Solver full metrics across all four databases.}
+\label{tab:SetB_Glasgow}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{B1} & 193 & 193 & 0 & 0 & 242 & 193 & 0 & 0 & 1351.23 & 1331.79 & 3.54 & 1335.33 \\
+ & \texttt{B2} & 193 & 0 & 0 & 193 & 242 & 193 & 0 & 0 & 1333.65 & 1331.25 & 3.37 & 1334.62 \\
+ & \texttt{B3} & 3,247 & 0 & 0 & 3,247 & 0 & 0 & 0 & 3,247 & 1303.27 & 1298.37 & 0.00 & 1298.37 \\
+\midrule
+ChEMBL (100k) & \texttt{B1} & 6,209 & 6,209 & 0 & 0 & 7,981 & 6,209 & 0 & 0 & 40928.56 & 40768.28 & 169.02 & 40937.30 \\
+ & \texttt{B2} & 6,209 & 0 & 0 & 6,209 & 7,981 & 6,209 & 0 & 0 & 40588.67 & 45081.23 & 193.88 & 45275.12 \\
+ & \texttt{B3} & 88,924 & 0 & 0 & 88,924 & 0 & 0 & 0 & 88,924 & 31773.03 & 31891.02 & 0.00 & 31891.02 \\
+\midrule
+ZINC (250k) & \texttt{B1} & 1,578 & 1,578 & 0 & 0 & 3,479 & 1,578 & 0 & 0 & 78913.71 & 75494.30 & 44.68 & 75538.99 \\
+ & \texttt{B2} & 1,578 & 0 & 0 & 1,578 & 3,479 & 1,578 & 0 & 0 & 75765.37 & 76450.25 & 47.68 & 76497.94 \\
+ & \texttt{B3} & 138,514 & 0 & 0 & 138,514 & 0 & 0 & 0 & 138,514 & 68483.07 & 69176.02 & 0.00 & 69176.02 \\
+\midrule
+PubChem (1M) & \texttt{B1} & 31,899 & 31,899 & 0 & 0 & 49,644 & 31,899 & 0 & 0 & 298499.19 & 295594.26 & 975.70 & 296569.95 \\
+ & \texttt{B2} & 31,899 & 0 & 0 & 31,899 & 49,644 & 31,899 & 0 & 0 & 293572.83 & 292811.35 & 963.68 & 293775.03 \\
+ & \texttt{B3} & 961,116 & 0 & 0 & 961,116 & 0 & 0 & 0 & 961,116 & 245444.11 & 259676.98 & 0.00 & 259676.98 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

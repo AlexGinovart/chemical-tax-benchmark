@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Set D: Combinatorial Symmetry --- RDKit (VF2 Native) across all four databases.}
+\label{tab:SetD_RDKit}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Database & Q & 2D Hits & 3D Hits & Diff & 2D Med. (ms) & 2D $p_{95}$ (ms) & 3D Med. (ms) & 3D $p_{95}$ (ms) \\
+\midrule
+NCI (5k) & \texttt{D1} & 8 & 8 & 0 & 44.47 & 44.74 & 45.82 & 47.11 \\
+\midrule
+ChEMBL (100k) & \texttt{D1} & 280 & 280 & 0 & 1529.71 & 1564.84 & 1594.04 & 1637.19 \\
+\midrule
+ZINC (250k) & \texttt{D1} & 272 & 272 & 0 & 2267.41 & 2310.86 & 2306.61 & 2348.68 \\
+\midrule
+PubChem (1M) & \texttt{D1} & 947 & 947 & 0 & 12834.52 & 13155.85 & 13025.66 & 13495.19 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

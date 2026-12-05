@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Set D: Combinatorial Symmetry --- Whitehouse Engine full metrics across all four databases.}
+\label{tab:SetD_Whitehouse}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{D1} & 8 & 8 & 0 & 0 & 8 & 8 & 0 & 0 & 23.77 & 26.86 & 0.07 & 26.93 \\
+\midrule
+ChEMBL (100k) & \texttt{D1} & 280 & 280 & 0 & 0 & 280 & 280 & 0 & 0 & 1073.71 & 1088.49 & 2.66 & 1091.15 \\
+\midrule
+ZINC (250k) & \texttt{D1} & 272 & 272 & 0 & 0 & 272 & 272 & 0 & 0 & 69.51 & 74.32 & 2.38 & 76.70 \\
+\midrule
+PubChem (1M) & \texttt{D1} & 947 & 947 & 0 & 0 & 954 & 947 & 0 & 0 & 1344.60 & 1448.02 & 6.52 & 1454.53 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

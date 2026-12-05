@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Set D: Combinatorial Symmetry --- VF3 full metrics across all four databases.}
+\label{tab:SetD_VF3}
+\resizebox{\textwidth}{!}{%
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+Database & Q & GT & P.Hits & P.FP & P.FN & Cand. & H.Hits & H.FP & H.FN & $T_{\mathrm{pure}}$ & $T_{\mathrm{filt}}$ & $T_{\mathrm{ref}}$ & $T_{\mathrm{hyb}}$ \\
+\midrule
+NCI (5k) & \texttt{D1} & 8 & 8 & 0 & 0 & 8 & 8 & 0 & 0 & 39.38 & 49.82 & 0.05 & 49.87 \\
+\midrule
+ChEMBL (100k) & \texttt{D1} & 280 & 280 & 0 & 0 & 280 & 280 & 0 & 0 & 1335.77 & 1671.88 & 3.24 & 1675.12 \\
+\midrule
+ZINC (250k) & \texttt{D1} & 272 & 272 & 0 & 0 & 272 & 272 & 0 & 0 & 1968.80 & 2042.60 & 2.60 & 2045.20 \\
+\midrule
+PubChem (1M) & \texttt{D1} & 947 & 947 & 0 & 0 & 954 & 947 & 0 & 0 & 8556.54 & 10665.26 & 6.53 & 10671.79 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
